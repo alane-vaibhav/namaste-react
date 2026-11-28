@@ -1,0 +1,27 @@
+{
+  "name": "react-full-course",
+  "version": "1.0.0",
+  "description": "Complete guide and practice for reactjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alane-vaibhav/namaste-react.git"
+  },
+  "keywords": [
+    "React.js"
+  ],
+  "author": "Vaibhav",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alane-vaibhav/namaste-react/issues"
+  },
+  "homepage": "https://github.com/alane-vaibhav/namaste-react#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "browserslist": [
+    "last 1 chrome version"
+  ]
+}
