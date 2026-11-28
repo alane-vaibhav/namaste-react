@@ -23,5 +23,9 @@
   },
   "browserslist": [
     "last 1 chrome version"
-  ]
+  ],
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
 }
