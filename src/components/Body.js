@@ -1,9 +1,24 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { listMockData } from "../utilis/mockData";
 import RestaurantCard from "./RestaurantCard";
 
 const Body = () => {
   const [listOfRestaurants, setListOfRestaurants] = useState(listMockData);
+
+  // useEffect(() => {
+  //   getRestaurants();
+  // }, []);
+
+  // const getRestaurants = async () => {
+  //   try {
+  //     const data = await fetch("https://namastedev.com/api/v1/listRestaurants");
+  //     const json = await data.json();
+  //     setListOfRestaurants(json.data);
+  //   } catch (error) {
+  //     console.error("Error fetching restaurants:", error);
+  //   }
+  // };
+
   return (
     <div className="body">
       <div className="search">
